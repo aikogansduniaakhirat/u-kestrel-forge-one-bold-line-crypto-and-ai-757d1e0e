@@ -1,0 +1,11 @@
+{
+  "name": "u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one line to /output/entry.txt: a bold, checkable prediction for crypto and AI in 2027.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts && cat out/entry.txt"
+  }
+}
